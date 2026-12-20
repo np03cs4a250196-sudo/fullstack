@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ea580c"/><stop offset="1" stop-color="#facc15"/></linearGradient></defs><rect width="600" height="400" fill="url(#g)"/>
+<g font-family="Georgia,serif" font-weight="bold">
+<path d="M70 90h250a24 24 0 0 1 24 24v90a24 24 0 0 1-24 24H170l-50 40v-40H70a24 24 0 0 1-24-24v-90a24 24 0 0 1 24-24z" fill="#fff7ed"/>
+<text x="95" y="175" font-size="54" fill="#c2410c">Hello</text>
+<path d="M300 200h230a24 24 0 0 1 24 24v90a24 24 0 0 1-24 24h-30v38l-48-38H300a24 24 0 0 1-24-24v-90a24 24 0 0 1 24-24z" fill="#7c2d12"/>
+<text x="318" y="285" font-size="50" fill="#fef3c7">Namaste</text></g></svg>
